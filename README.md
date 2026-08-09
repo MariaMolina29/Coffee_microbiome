@@ -13,7 +13,7 @@ Raw data from BioProject: PRJNA1305218
 - Analysis with eggnog for GO
 - Protein prediction with bakta
 
-  Now, output2 returns to part 3 and uses reads and contigs to:
+Now, output2 returns to part 3 and uses reads and contigs to:
 - Assigns taxonomy with Tiara and Kraken
 - Find mucilage degradation enzymes with dbCAN3
 
